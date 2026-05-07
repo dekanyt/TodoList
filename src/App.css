@@ -1,0 +1,45 @@
+form{
+  width: 1170px;
+  margin: auto;
+  display: flex;
+  gap: 20px;
+}
+
+form input{
+flex-basis: 80%;
+  height: 40px;
+}
+form button{
+flex-basis: 20%;
+}
+
+.list{
+  width: 1170px;
+  margin: auto;
+  margin-top: 20px;
+}
+.list ul{
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.list ul li{
+  padding: 10px;
+  background-color: black;
+  color: white;
+  text-align: left;
+  position: relative;
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+.list ul li span{
+  position: absolute;
+  right: 20px;
+  cursor: pointer;
+}
+
+.completetodo{
+  text-decoration: line-through;
+  color:red !important;
+  background-color: yellow !important;
+}
